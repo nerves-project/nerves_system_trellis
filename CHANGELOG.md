@@ -12,6 +12,17 @@ follows:
    releases, and Linux kernel updates. They're also made to fix bugs and add
    features to the build infrastructure.
 
+## v0.6.6
+
+This is a Linux kernel security release. It fixes CVE-2026-98232.
+
+* Changes
+  * Remove `CONFIG_CRYPTO_DEV_SUN4I_SS_PRNG` from the kernel configuration.
+    Linux 6.18.40 removed the sun4i-ss PRNG.
+
+* Package updates
+  * Linux 6.18.66
+
 ## v0.6.5
 
 This is an Erlang security and bug fix release.
